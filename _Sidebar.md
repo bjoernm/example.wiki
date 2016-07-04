@@ -1,2 +1,2 @@
 * [[line|asd]]
-* * test
+* test
