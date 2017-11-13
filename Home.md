@@ -63,7 +63,7 @@ sdf
 a
 sdf
 asdf
-# Example
+# Hello
 Welcome to the example wiki!
 * one
  * two
